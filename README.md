@@ -8,7 +8,7 @@
 
 > **Official Plug-and-Play Implementation** of the CVPR 2026 paper:  
 > ***Forecast the Principal, Stabilize the Residual: Subspace-Aware Feature Caching for Diffusion Transformers***  
-> Guantao Chen, Shikang Zheng, Yuqi Lin, Linfeng Zhang
+> Guantao Chen*, Shikang Zheng*, Yuqi Lin, Linfeng Zhang
 
 **SVD-Cache** is a clean, standalone, zero-fork PyTorch library that decouples **subspace decomposition** from **feature forecasting** and **step scheduling**. Instead of coupling caching logic to a forked model repository (such as TaylorSeer), `svdcache` exclusively owns:
 
